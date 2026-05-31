@@ -1,0 +1,37 @@
+_format_version: "3.0"
+services:
+  - name: static_assets
+    url: http://nginx:80
+    routes:
+    - name: static-all
+      paths:
+        - /yin
+        - /yang
+        - /yin.html
+        - /yang.html
+      strip_path: false
+
+  - name: Yang
+  #  url: http://host.docker.internal:4001
+    url: http://10.0.2.4:4001
+    routes:
+    - name: yang-api # or whatever you want as long as it's unique. It's just a label
+      paths:
+       - /yang/v1  # With the version number it won't clash with the nginx path /yang/           
+      strip_path: true  # Match on yang, but remove it from the incoming request  
+
+  - name: Yin 
+   # url: http://host.docker.internal:4000 # host.docker.internal enables a container to access host services - i.e. app not in same net
+    url: http://10.0.2.4:4000
+    routes:
+    - name: yin-api  
+      paths:
+       - /yin/v1
+      strip_path: true
+
+
+plugins:
+  - name: rate-limiting
+    config:
+      minute: 9      # 9 requests per minute on all routes. Need to name the routes tm make them different
+      policy: local  # Counters in node memory. Could be say, policy: redis to store counts in an in-memory database

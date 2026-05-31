@@ -1,0 +1,4 @@
+# No need to include directories and files outside the context set in compose
+# i.e. ./yin an ./yang in this case
+# Also, comments in this file must be on their own line
+node_modules
