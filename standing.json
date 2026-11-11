@@ -1,0 +1,177 @@
+[
+  {
+    "position": 1,
+    "driver": "Kimi Antonelli",
+    "points": 390,
+    "team": "Mercedes",
+    "nationality": "Italian"
+  },
+  {
+    "position": 2,
+    "driver": "Max Verstappen",
+    "points": 279,
+    "team": "Red Bull Racing",
+    "nationality": "Dutch"
+  },
+  {
+    "position": 3,
+    "driver": "George Russell",
+    "points": 262,
+    "team": "Mercedes",
+    "nationality": "British"
+  },
+  {
+    "position": 4,
+    "driver": "Lewis Hamilton",
+    "points": 261,
+    "team": "Ferrari",
+    "nationality": "British"
+  },
+  {
+    "position": 5,
+    "driver": "Charles Leclerc",
+    "points": 249,
+    "team": "Ferrari",
+    "nationality": "Monégasque"
+  },
+  {
+    "position": 6,
+    "driver": "Lando Norris",
+    "points": 246,
+    "team": "McLaren",
+    "nationality": "British"
+  },
+  {
+    "position": 7,
+    "driver": "Oscar Piastri",
+    "points": 152,
+    "team": "McLaren",
+    "nationality": "Australian"
+  },
+  {
+    "position": 8,
+    "driver": "Isack Hadjar",
+    "points": 122,
+    "team": "Red Bull Racing",
+    "nationality": "French"
+  },
+  {
+    "position": 9,
+    "driver": "Liam Lawson",
+    "points": 89,
+    "team": "Racing Bulls",
+    "nationality": "New Zealander"
+  },
+  {
+    "position": 10,
+    "driver": "Pierre Gasly",
+    "points": 42,
+    "team": "Alpine",
+    "nationality": "French"
+  },
+  {
+    "position": 11,
+    "driver": "Arvid Lindblad",
+    "points": 38,
+    "team": "Racing Bulls",
+    "nationality": "British"
+  },
+  {
+    "position": 12,
+    "driver": "Franco Colapinto",
+    "points": 27,
+    "team": "Alpine",
+    "nationality": "Argentinian"
+  },
+  {
+    "position": 13,
+    "driver": "Oliver Bearman",
+    "points": 23,
+    "team": "Haas F1 Team",
+    "nationality": "British"
+  },
+  {
+    "position": 14,
+    "driver": "Gabriel Bortoleto",
+    "points": 14,
+    "team": "Audi",
+    "nationality": "Brazilian"
+  },
+  {
+    "position": 15,
+    "driver": "Nico Hulkenberg",
+    "points": 14,
+    "team": "Audi",
+    "nationality": "German"
+  },
+  {
+    "position": 16,
+    "driver": "Esteban Ocon",
+    "points": 7,
+    "team": "Haas F1 Team",
+    "nationality": "French"
+  },
+  {
+    "position": 17,
+    "driver": "Fernando Alonso",
+    "points": 7,
+    "team": "Aston Martin",
+    "nationality": "Spanish"
+  },
+  {
+    "position": 18,
+    "driver": "Carlos Sainz",
+    "points": 7,
+    "team": "Williams",
+    "nationality": "Spanish"
+  },
+  {
+    "position": 19,
+    "driver": "Alexander Albon",
+    "points": 5,
+    "team": "Williams",
+    "nationality": "Thai"
+  },
+  {
+    "position": 20,
+    "driver": "Yuki Tsunoda",
+    "points": 1,
+    "team": "Racing Bulls",
+    "nationality": "Japanese"
+  },
+  {
+    "position": 21,
+    "driver": "Ryo Hirakawa",
+    "points": 1,
+    "team": "Haas F1 Team",
+    "nationality": "Japanese"
+  },
+  {
+    "position": 22,
+    "driver": "Lance Stroll",
+    "points": 0,
+    "team": "Aston Martin",
+    "nationality": "Canadian"
+  },
+  {
+    "position": 23,
+    "driver": "Valtteri Bottas",
+    "points": 0,
+    "team": "Cadillac",
+    "nationality": "Finnish"
+  },
+  {
+    "position": 24,
+    "driver": "Sergio Perez",
+    "points": 0,
+    "team": "Cadillac",
+    "nationality": "Mexican"
+  },
+  {
+    "position": 25,
+    "driver": "Rafael Camara",
+    "points": 0,
+    "team": "Haas F1 Team",
+    "nationality": "Brazilian"
+  }
+]
