@@ -1,9 +1,0 @@
-
-https://youtu.be/teJNU1ObU-o
-https://youtu.be/oRdOQ-I4CA0
-
-price-list showing dynamic html also covered in video
-https://github.com/tonynicoldev/price-list.git
-
-html, css and JS from today
-https://github.com/tonynicoldev/html.git
